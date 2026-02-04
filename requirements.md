@@ -1,4 +1,4 @@
-> 😈 EVIL 😈:
+
 1. Introduction
 In college campuses, students often lose personal items like ID cards, mobile phones, wallets, books, etc. Currently, most campuses rely on WhatsApp groups or notice boards, which are not organized and are time-consuming.
 This project aims to create a simple digital platform where students can report lost or found items and get notified when a similar item is found.
